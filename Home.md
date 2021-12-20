@@ -4,7 +4,7 @@
 * Ementa das aulas e referências dos seminários
 
 ### Referências
-* Fundamentos e conceitos generalistas introdutórios
+* Fundamentos e conceitos generalistas introdutórios [(link)](https://github.com/daltonmartins/aprendizagemdemaquina_aplicada_na_cienciadainformacao/wiki/Refer%C3%AAncias-fundamentos)
 * Relatórios técnicos setoriais
 * Artigos científicos, capítulos e livros acadêmicos
 
