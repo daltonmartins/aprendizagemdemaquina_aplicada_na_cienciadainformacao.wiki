@@ -1,7 +1,7 @@
 ### Organização do curso: 
 
 * [Ementa oficial](http://ppgcinf.fci.unb.br/images/Ementas/2-2121/EstudosAvancadosemCI_Dalton_Martins.pdf) da disciplina.
-* Ementa das aulas e referências dos seminários
+* [Ementa das aulas](https://github.com/daltonmartins/aprendizagemdemaquina_aplicada_na_cienciadainformacao/wiki/Ementa-das-aulas-e-semin%C3%A1rios) e referências dos seminários
 
 ### Referências
 * [Fundamentos e conceitos ](https://github.com/daltonmartins/aprendizagemdemaquina_aplicada_na_cienciadainformacao/wiki/Refer%C3%AAncias-fundamentos)generalistas introdutórios
