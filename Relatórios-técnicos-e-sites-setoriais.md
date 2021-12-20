@@ -5,3 +5,5 @@
 * Machine Learning + Libraries: A Report on the State of the Field ([Library of Congress](https://blogs.loc.gov/thesignal/2020/07/machine-learning-libraries-a-report-on-the-state-of-the-field/))
 * [AEOLIAN](https://www.aeolian-network.net/) (Artificial Intelligence for Cultural Organisations)
 * [IFLA](https://repository.ifla.org/handle/123456789/1646) Statement on Libraries and Artificial Intelligence
+* AI & Arts ([The Alan Turing Institute](https://www.turing.ac.uk/research/interest-groups/ai-arts))
+* [Cultural AI](https://www.cultural-ai.nl/)
