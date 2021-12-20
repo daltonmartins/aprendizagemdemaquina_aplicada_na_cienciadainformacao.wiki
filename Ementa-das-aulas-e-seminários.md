@@ -2,6 +2,7 @@
 
 **1. Introdução** (PDF)
 * Ementa, objetivos, apresentação dos alunos e docente. Visão geral da Aprendizagem de Máquina (AM) no contexto da Ciência da Informação (temas, aplicações, estudos setoriais, abordagens). Frameworks e ciclos de vida de projetos de AM.
+* Artigo 1 - [The CRISP-DM Model](https://mineracaodedados.files.wordpress.com/2012/04/the-crisp-dm-model-the-new-blueprint-for-data-mining-shearer-colin.pdf): The New Blueprint for Data Mining
 
 ***
 
