@@ -1,5 +1,5 @@
 Livros de referência para fundamentação teórica e conceitos genéricos sobre Aprendizagem de Máquina:
 
-* [Introdução ao Data Mining](https://www.amazon.com.br/Introdu%C3%A7%C3%A3o-Data-Mining-Minera%C3%A7%C3%A3o-Dados/dp/8573937610/ref=pd_sbs_6/132-9053085-1767341?pd_rd_w=hjf53&pf_rd_p=9175a6cb-27e9-4c8e-b27e-0da5a40be6eb&pf_rd_r=K89YR6AZS98RS6GYRPH1&pd_rd_r=26a311d9-76ce-4e38-b2ee-77e961eeffdb&pd_rd_wg=SKwk6&pd_rd_i=8573937610&psc=1). Mineração de Dados 
-* [Introdução à mineração de dados](https://www.amazon.com.br/Introdu%C3%A7%C3%A3o-Minera%C3%A7%C3%A3o-Conceitos-Algoritmos-Aplica%C3%A7%C3%B5es/dp/8547200983): Conceitos básicos, algoritmos e aplicações 
-* [Inteligência Artificial](https://www.amazon.com.br/Intelig%C3%AAncia-Artificial-Abordagem-Aprendizado-M%C3%A1quina/dp/8521637349/ref=pd_lpo_1?pd_rd_i=8521637349&psc=1) - Uma Abordagem de Aprendizado de Máquina
+* [Introdução ao Data Mining](https://www.amazon.com.br/Introdu%C3%A7%C3%A3o-Data-Mining-Minera%C3%A7%C3%A3o-Dados/dp/8573937610/ref=pd_sbs_6/132-9053085-1767341?pd_rd_w=hjf53&pf_rd_p=9175a6cb-27e9-4c8e-b27e-0da5a40be6eb&pf_rd_r=K89YR6AZS98RS6GYRPH1&pd_rd_r=26a311d9-76ce-4e38-b2ee-77e961eeffdb&pd_rd_wg=SKwk6&pd_rd_i=8573937610&psc=1). Mineração de Dados (2009) 
+* [Introdução à mineração de dados](https://www.amazon.com.br/Introdu%C3%A7%C3%A3o-Minera%C3%A7%C3%A3o-Conceitos-Algoritmos-Aplica%C3%A7%C3%B5es/dp/8547200983): Conceitos básicos, algoritmos e aplicações (2016)
+* [Inteligência Artificial](https://www.amazon.com.br/Intelig%C3%AAncia-Artificial-Abordagem-Aprendizado-M%C3%A1quina/dp/8521637349/ref=pd_lpo_1?pd_rd_i=8521637349&psc=1) - Uma Abordagem de Aprendizado de Máquina (2021)
