@@ -2,6 +2,7 @@
 
 * AI in relation to GLAMs ([Europeana](https://pro.europeana.eu/project/ai-in-relation-to-glams))
 * The [Museums + AI Network](https://themuseumsai.network/): ver especialmente [AI: A Museum Planning Toolkit](https://themuseumsainetwork.files.wordpress.com/2020/02/20190317_museums-and-ai-toolkit_rl_web.pdf)
+* [List of Artificial Intelligence](https://www.artsmetrics.com/en/list-of-artificial-intelligence-ai-initiatives-in-museums/) (AI) initiatives in museums
 * Machine Learning + Libraries: A Report on the State of the Field ([Library of Congress](https://blogs.loc.gov/thesignal/2020/07/machine-learning-libraries-a-report-on-the-state-of-the-field/))
 * [AEOLIAN](https://www.aeolian-network.net/) (Artificial Intelligence for Cultural Organisations)
 * [IFLA](https://repository.ifla.org/handle/123456789/1646) Statement on Libraries and Artificial Intelligence
