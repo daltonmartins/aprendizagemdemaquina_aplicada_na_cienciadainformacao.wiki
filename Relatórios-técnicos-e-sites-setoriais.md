@@ -7,3 +7,5 @@
 * [IFLA](https://repository.ifla.org/handle/123456789/1646) Statement on Libraries and Artificial Intelligence
 * AI & Arts ([The Alan Turing Institute](https://www.turing.ac.uk/research/interest-groups/ai-arts))
 * [Cultural AI](https://www.cultural-ai.nl/)
+* Image Analysis for Archival Discovery [(Aida)](https://projectaida.org/)
+
