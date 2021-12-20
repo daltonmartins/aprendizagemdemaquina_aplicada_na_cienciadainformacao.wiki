@@ -6,3 +6,11 @@
 * Fundamentos e conceitos generalistas introdutórios
 * Relatórios técnicos setoriais
 * Artigos científicos, capítulos e livros acadêmicos
+
+### Laboratório
+* Sobre a ferramenta Weka
+* Exercícios práticos
+
+### Avaliação
+* Artigo científico
+* Projeto aplicado
