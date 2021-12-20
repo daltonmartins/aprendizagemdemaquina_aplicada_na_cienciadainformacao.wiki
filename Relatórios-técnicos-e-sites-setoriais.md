@@ -12,3 +12,7 @@
 * Image Analysis for Archival Discovery [(Aida)](https://projectaida.org/)
 * [Ai4Media](https://www.ai4media.eu/)
 
+### Códigos e dados para experimentação e teste (majoritariamente em Python ;-)):
+* GLAM [Workbench](https://glam-workbench.net/)
+* Introduction to [Cultural Analytics & Python](https://melaniewalsh.github.io/Intro-Cultural-Analytics/welcome.html)
+
