@@ -1,1 +1,0 @@
-Welcome to the aprendizagemdemaquina_aplicada_na_cienciadainformacao wiki!
