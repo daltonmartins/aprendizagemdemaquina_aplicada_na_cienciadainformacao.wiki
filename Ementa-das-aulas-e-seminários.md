@@ -5,5 +5,5 @@
 ***
 
 2. Pré-processamento de dados. (PDF)
-* Artigo 1
-* Artigo 2
+* Artigo 1 - [Data Cleaning: Problems and Current Approaches](https://www.betterevaluation.org/sites/default/files/data_cleaning.pdf)
+* Artigo 2 - [Tidy data](https://www.jstatsoft.org/index.php/jss/article/view/v059i10/v59i10.pdf)
