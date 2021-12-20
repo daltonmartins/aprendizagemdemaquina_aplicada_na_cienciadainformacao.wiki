@@ -9,7 +9,7 @@
 * [Artigos científicos](https://github.com/daltonmartins/aprendizagemdemaquina_aplicada_na_cienciadainformacao/wiki/Refer%C3%AAncias-cient%C3%ADficas), capítulos e livros acadêmicos
 
 ### Laboratório
-* Sobre a ferramenta Weka
+* Sobre a [ferramenta Weka](https://github.com/daltonmartins/aprendizagemdemaquina_aplicada_na_cienciadainformacao/wiki/Sobre-a-ferramenta-Weka)
 * Exercícios práticos
 
 ### Avaliação
