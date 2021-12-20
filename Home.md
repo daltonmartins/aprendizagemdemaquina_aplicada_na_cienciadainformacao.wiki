@@ -5,7 +5,7 @@
 
 ### Referências
 * [Fundamentos e conceitos ](https://github.com/daltonmartins/aprendizagemdemaquina_aplicada_na_cienciadainformacao/wiki/Refer%C3%AAncias-fundamentos)generalistas introdutórios
-* Relatórios técnicos setoriais
+* [Relatórios técnicos](https://github.com/daltonmartins/aprendizagemdemaquina_aplicada_na_cienciadainformacao/wiki/Relat%C3%B3rios-t%C3%A9cnicos-setoriais)setoriais
 * Artigos científicos, capítulos e livros acadêmicos
 
 ### Laboratório
