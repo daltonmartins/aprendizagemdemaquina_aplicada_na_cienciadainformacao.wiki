@@ -1,5 +1,6 @@
 ### Lista de referências: 
 
+* [AI4LAM](https://sites.google.com/view/ai4lam) - artificial intelligence in, for and by libraries, archives and museums. 
 * AI in relation to GLAMs ([Europeana](https://pro.europeana.eu/project/ai-in-relation-to-glams))
 * The [Museums + AI Network](https://themuseumsai.network/): ver especialmente [AI: A Museum Planning Toolkit](https://themuseumsainetwork.files.wordpress.com/2020/02/20190317_museums-and-ai-toolkit_rl_web.pdf)
 * [List of Artificial Intelligence](https://www.artsmetrics.com/en/list-of-artificial-intelligence-ai-initiatives-in-museums/) (AI) initiatives in museums
