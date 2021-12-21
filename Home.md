@@ -11,6 +11,7 @@
 ### Laboratório
 * Sobre a [ferramenta Weka](https://github.com/daltonmartins/aprendizagemdemaquina_aplicada_na_cienciadainformacao/wiki/Sobre-a-ferramenta-Weka)
 * Exercícios práticos
+* [Exemplos de aplicações](https://exploreai.jisc.ac.uk/) de AM (Explore AI - JISC)
 
 ### Avaliação
 * Artigo científico
