@@ -12,3 +12,10 @@
 * **Tópicos:** discute o processo e as etapas de pré-processamento de dados. Contextualiza a questão da qualidade dos dados e a necessidade de procedimentos de coleta, tratamento, análise e visualização para a compreensão adequada dos dados e posterior análise em algoritmos de aprendizagem de máquina. 
 * **Artigo 1** - Rahm, E., & Do, H. H. (2000). [Data cleaning: Problems and current approaches.](https://www.betterevaluation.org/sites/default/files/data_cleaning.pdf). IEEE Data Eng. Bull., 23(4), 3-13.
 * **Artigo 2** - Wickham, H. (2014). [Tidy data](https://www.jstatsoft.org/index.php/jss/article/view/v059i10/v59i10.pdf). Journal of statistical software, 59(1), 1-23.
+
+***
+
+**3. O ambiente de laboratório da disciplina: plataforma KNIME** (PDF)
+* **Tópicos:** discute diferentes abordagens para o desenvolvimento de aplicações para aprendizagem de máquina, justificando a escolha para a disciplina no contexto da Ciência da Informação. Apresenta a plataforma KNIME, suas principais funcionalidades, referências de estudo complementar e abordagens que serão utilizadas nas aulas e projetos da disciplina. 
+* **Artigo 1** 
+* **Artigo 2** 
