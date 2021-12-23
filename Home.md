@@ -9,7 +9,7 @@
 * [Artigos científicos](https://github.com/daltonmartins/aprendizagemdemaquina_aplicada_na_cienciadainformacao/wiki/Refer%C3%AAncias-cient%C3%ADficas), capítulos e livros acadêmicos
 
 ### Laboratório
-* Sobre a [ferramenta Knime](https://github.com/daltonmartins/aprendizagemdemaquina_aplicada_na_cienciadainformacao/wiki/Sobre-a-ferramenta-Weka)
+* Sobre a [ferramenta Knime](https://github.com/daltonmartins/aprendizagemdemaquina_aplicada_na_cienciadainformacao/wiki/Sobre-a-ferramenta-Knime)
 * Exercícios práticos
 * [Exemplos de aplicações](https://exploreai.jisc.ac.uk/) de AM (Explore AI - JISC)
 
