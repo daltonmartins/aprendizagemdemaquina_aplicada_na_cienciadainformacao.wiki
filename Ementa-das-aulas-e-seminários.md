@@ -1,7 +1,7 @@
 ### Detalhamento das aulas
 
 **1. Introdução** (PDF)
-* Tópicos: Ementa, objetivos, apresentação dos alunos e docente. Visão geral da Aprendizagem de Máquina (AM) no contexto da Ciência da Informação (temas, aplicações, estudos setoriais, abordagens). Frameworks e ciclos de vida de projetos de AM.
+* **Tópicos:** Ementa, objetivos, apresentação dos alunos e docente. Visão geral da Aprendizagem de Máquina (AM) no contexto da Ciência da Informação (temas, aplicações, estudos setoriais, abordagens). Frameworks e ciclos de vida de projetos de AM.
 * **Artigo 1** - [The CRISP-DM Model](https://mineracaodedados.files.wordpress.com/2012/04/the-crisp-dm-model-the-new-blueprint-for-data-mining-shearer-colin.pdf): The New Blueprint for Data Mining
 * **Artigo 2** - V. Pontello, H. Beckmann and C. Lanquillon, "Meta-learning approach for implementation of AI methods in the context of CRISP-DM with case studies from master data management," 2021 IEEE International Conference on Engineering, Technology and Innovation (ICE/ITMC), 2021, pp. 1-9, doi: [10.1109/ICE/ITMC52061.2021.9570265.](https://ieeexplore.ieee.org/document/9570265)
 * Referência técnica: [Choosing the right estimator](https://scikit-learn.org/stable/tutorial/machine_learning_map/index.html) (Sci-kit Learn)
@@ -9,6 +9,6 @@
 ***
 
 **2. Pré-processamento de dados** (PDF)
-* Tópicos: discute o processo e as etapas de pré-processamento de dados. Contextualiza a questão da qualidade dos dados e a necessidade de procedimentos de coleta, tratamento, análise e visualização para a compreensão adequada dos dados e posterior análise em algoritmos de aprendizagem de máquina. 
+* **Tópicos:** discute o processo e as etapas de pré-processamento de dados. Contextualiza a questão da qualidade dos dados e a necessidade de procedimentos de coleta, tratamento, análise e visualização para a compreensão adequada dos dados e posterior análise em algoritmos de aprendizagem de máquina. 
 * **Artigo 1** - Rahm, E., & Do, H. H. (2000). [Data cleaning: Problems and current approaches.](https://www.betterevaluation.org/sites/default/files/data_cleaning.pdf). IEEE Data Eng. Bull., 23(4), 3-13.
 * **Artigo 2** - Wickham, H. (2014). [Tidy data](https://www.jstatsoft.org/index.php/jss/article/view/v059i10/v59i10.pdf). Journal of statistical software, 59(1), 1-23.
