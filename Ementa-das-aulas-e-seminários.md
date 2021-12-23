@@ -9,5 +9,5 @@
 ***
 
 **2. Pré-processamento de dados** (PDF)
-* Artigo 1 - Rahm, E., & Do, H. H. (2000). [Data cleaning: Problems and current approaches.](https://www.betterevaluation.org/sites/default/files/data_cleaning.pdf). IEEE Data Eng. Bull., 23(4), 3-13.
-* Artigo 2 - Wickham, H. (2014). [Tidy data](https://www.jstatsoft.org/index.php/jss/article/view/v059i10/v59i10.pdf). Journal of statistical software, 59(1), 1-23.
+* **Artigo 1** - Rahm, E., & Do, H. H. (2000). [Data cleaning: Problems and current approaches.](https://www.betterevaluation.org/sites/default/files/data_cleaning.pdf). IEEE Data Eng. Bull., 23(4), 3-13.
+* **Artigo 2** - Wickham, H. (2014). [Tidy data](https://www.jstatsoft.org/index.php/jss/article/view/v059i10/v59i10.pdf). Journal of statistical software, 59(1), 1-23.
