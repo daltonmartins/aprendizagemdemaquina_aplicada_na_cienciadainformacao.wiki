@@ -7,6 +7,7 @@
 * Referência técnica: 
 > * [Choosing the right estimator](https://scikit-learn.org/stable/tutorial/machine_learning_map/index.html) (Sci-kit Learn)
 > * [Relatórios técnicos setoriais](https://github.com/daltonmartins/aprendizagemdemaquina_aplicada_na_cienciadainformacao/wiki/Relat%C3%B3rios-t%C3%A9cnicos-e-sites-setoriais) de aplicações de AM na CI
+> * [Top Data Science and Machine Learning Methods Used in 2018, 2019](https://www.kdnuggets.com/2019/04/top-data-science-machine-learning-methods-2018-2019.html)
 
 ***
 
