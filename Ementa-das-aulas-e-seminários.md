@@ -5,8 +5,8 @@
 * **Artigo 1** - [The CRISP-DM Model](https://mineracaodedados.files.wordpress.com/2012/04/the-crisp-dm-model-the-new-blueprint-for-data-mining-shearer-colin.pdf): The New Blueprint for Data Mining
 * **Artigo 2** - V. Pontello, H. Beckmann and C. Lanquillon, "Meta-learning approach for implementation of AI methods in the context of CRISP-DM with case studies from master data management," 2021 IEEE International Conference on Engineering, Technology and Innovation (ICE/ITMC), 2021, pp. 1-9, doi: [10.1109/ICE/ITMC52061.2021.9570265.](https://ieeexplore.ieee.org/document/9570265)
 * Referência técnica: 
-* [Choosing the right estimator](https://scikit-learn.org/stable/tutorial/machine_learning_map/index.html) (Sci-kit Learn)
-* [Relatórios técnicos setoriais](https://github.com/daltonmartins/aprendizagemdemaquina_aplicada_na_cienciadainformacao/wiki/Relat%C3%B3rios-t%C3%A9cnicos-e-sites-setoriais) de aplicações de AM na CI
+> * [Choosing the right estimator](https://scikit-learn.org/stable/tutorial/machine_learning_map/index.html) (Sci-kit Learn)
+> * [Relatórios técnicos setoriais](https://github.com/daltonmartins/aprendizagemdemaquina_aplicada_na_cienciadainformacao/wiki/Relat%C3%B3rios-t%C3%A9cnicos-e-sites-setoriais) de aplicações de AM na CI
 
 ***
 
