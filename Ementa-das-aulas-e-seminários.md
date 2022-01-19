@@ -20,7 +20,7 @@
 
 ***
 
-**3. O ambiente de laboratório da disciplina: plataforma KNIME** (PDF)
-* **Tópicos:** discute diferentes abordagens para o desenvolvimento de aplicações para aprendizagem de máquina, justificando a escolha para a disciplina no contexto da Ciência da Informação. Apresenta a plataforma KNIME, suas principais funcionalidades, referências de estudo complementar e abordagens que serão utilizadas nas aulas e projetos da disciplina. 
+**3. O ambiente de laboratório da disciplina: plataforma KNIME. Laboratórios exemplos de pré-processamento de dados.** (PDF)
+* **Tópicos:** discute diferentes abordagens para o desenvolvimento de aplicações para aprendizagem de máquina, justificando a escolha para a disciplina no contexto da Ciência da Informação. Apresenta a plataforma KNIME, suas principais funcionalidades, referências de estudo complementar e abordagens que serão utilizadas nas aulas e projetos da disciplina. Apresenta exemplos e aplicações do KNIME para pré-processamento de dados.
 * **Artigo 1** - Altalhi, A.H., Luna, J.M., Vallejo, M.A. and Ventura, S. (2017), [Evaluation and comparison of open source software suites for data mining and knowledge discovery](https://www.researchgate.net/publication/314151385_Evaluation_and_Comparison_of_Open_Source_Software_Suites_for_Data_Mining_and_Knowledge_Discovery). WIREs Data Mining Knowl Discov, 7: e1204. https://doi.org/10.1002/widm.1204
 * **Artigo 2** - Hora, G. S., Menezes, J. S. S., dos Santos Júnior, G. P., & Neto, A. N. R. (2018). [Avaliação de ferramentas de mineração de dados: uma abordagem com o modelo tam](https://periodicos.set.edu.br/exatas/article/view/5398/2701). Interfaces Científicas-Exatas e Tecnológicas, 2(3), 109-121.
