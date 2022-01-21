@@ -1,6 +1,6 @@
 ### Detalhamento das aulas
 
-**1. Introdução** ([PDF](https://unbbr-my.sharepoint.com/:b:/g/personal/daltonmartins_unb_br/EVr932oURH9BkBaxgTfV1v8B6cZfkaM_gRpq8z3G6hAPKw?e=oOWz1I))
+**1. Introdução** ([PDF](https://unbbr-my.sharepoint.com/:b:/g/personal/daltonmartins_unb_br/EYg_MfxaWC1DkAv7-T0bX2EBdOjruUUyb2h54VqONSOGyQ?e=5gzJd8))
 * **Tópicos:** Ementa, objetivos, apresentação dos alunos e docente. Visão geral da Aprendizagem de Máquina (AM) no contexto da Ciência da Informação (temas, aplicações, estudos setoriais, abordagens). Frameworks e ciclos de vida de projetos de AM.
 * **Artigo 1** - [The CRISP-DM Model](https://mineracaodedados.files.wordpress.com/2012/04/the-crisp-dm-model-the-new-blueprint-for-data-mining-shearer-colin.pdf): The New Blueprint for Data Mining
 * **Artigo 2** - V. Pontello, H. Beckmann and C. Lanquillon, "Meta-learning approach for implementation of AI methods in the context of CRISP-DM with case studies from master data management," 2021 IEEE International Conference on Engineering, Technology and Innovation (ICE/ITMC), 2021, pp. 1-9, doi: [10.1109/ICE/ITMC52061.2021.9570265.](https://ieeexplore.ieee.org/document/9570265)
