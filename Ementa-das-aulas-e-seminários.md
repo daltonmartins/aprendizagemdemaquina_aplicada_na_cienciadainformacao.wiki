@@ -30,4 +30,4 @@
 **4. Aprendizagem não-supervisionada - parte I - Regras de Associação - Algoritmo APRIORI** ([PPT](https://unbbr-my.sharepoint.com/:p:/g/personal/daltonmartins_unb_br/Eed4pFkXSqNKqJqYA_iXunEBPGSWbqF3gFYJ55kgcqipqg?e=h624jx))
 * **Tópicos:** Introduz o conceito de aprendizagem não-supervisionada. Discute os princípios dos métodos descritivos. Apresenta os conceitos de regras de associação. Estuda e implementa o algoritmo APRIORI utilizando o KNIME.
 * **Artigo 1** - CARVALHO, M. B.; TSUNODA, D. F. [Análise de dados em artigos recuperados da Web of Science (WoS)](https://brapci.inf.br/index.php/res/download/52937). Encontros Bibli: Revista Eletrônica de Biblioteconomia e Ciência da Informação, v. 23, n. esp., p. 112-125, 2018. DOI: 10.5007/1518-2924.2018v23nespp112 Acesso em: 02 mar. 2022.
-* **Artigo 2** 
+* **Artigo 2** - Rim Rekik, Ilhem Kallel, Jorge Casillas, Adel M. Alimi, Assessing web sites quality: A systematic literature review by text and association rules mining, International Journal of Information Management, Volume 38, Issue 1, 2018, Pages 201-216, ISSN 0268-4012, https://doi.org/10.1016/j.ijinfomgt.2017.06.007.
