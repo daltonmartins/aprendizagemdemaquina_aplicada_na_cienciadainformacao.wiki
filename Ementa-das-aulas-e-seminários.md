@@ -31,3 +31,10 @@
 * **Tópicos:** Introduz o conceito de aprendizagem não-supervisionada. Discute os princípios dos métodos descritivos. Apresenta os conceitos de regras de associação. Estuda e implementa o algoritmo APRIORI utilizando o KNIME.
 * **Artigo 1** - CARVALHO, M. B.; TSUNODA, D. F. [Análise de dados em artigos recuperados da Web of Science (WoS)](https://brapci.inf.br/index.php/res/download/52937). Encontros Bibli: Revista Eletrônica de Biblioteconomia e Ciência da Informação, v. 23, n. esp., p. 112-125, 2018. DOI: 10.5007/1518-2924.2018v23nespp112 Acesso em: 02 mar. 2022.
 * **Artigo 2** - Rim Rekik, Ilhem Kallel, Jorge Casillas, Adel M. Alimi, Assessing web sites quality: A systematic literature review by text and association rules mining, International Journal of Information Management, Volume 38, Issue 1, 2018, Pages 201-216, ISSN 0268-4012, https://doi.org/10.1016/j.ijinfomgt.2017.06.007.
+
+***
+
+**5. Aprendizagem não-supervisionada - parte II - Análise de agrupamento - ** ([PPT](https://unbbr-my.sharepoint.com/:p:/g/personal/daltonmartins_unb_br/EdSjyKDrfJxJvRs0s0Fw9x4BzbvyA0BSKANMuO841m4puQ?e=drLCVr))
+* **Tópicos:** Apresenta o conceito de análise de agrupamento. Discute definições básicas de tipos de agrupamento e características dos dados. Apresenta as etapas de um projeto aplicado de análise de agrupamento. Apresenta as métricas e medidas de análise.
+* **Artigo 1** -  Lund, B. and Ma, J. (2021), "A review of cluster analysis techniques and their uses in library and information science research: k-means and k-medoids clustering", Performance Measurement and Metrics, Vol. 22 No. 3, pp. 161-173. https://doi.org/10.1108/PMM-05-2021-0026
+* **Artigo 2** - Xin Gu and Karen L. Blackmore. 2019. Developing a scholar classification scheme from publication patterns in academic science: A cluster analysis approach. J. Assoc. Inf. Sci. Technol. 70, 11 (November 2019), 1262–1276. DOI:https://doi.org/10.1002/asi.24195
