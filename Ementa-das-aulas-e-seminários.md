@@ -38,3 +38,10 @@
 * **Tópicos:** Apresenta o conceito de análise de agrupamento. Discute definições básicas de tipos de agrupamento e características dos dados. Apresenta as etapas de um projeto aplicado de análise de agrupamento. Apresenta as métricas e medidas de análise.
 * **Artigo 1** -  Lund, B. and Ma, J. (2021), "A review of cluster analysis techniques and their uses in library and information science research: k-means and k-medoids clustering", Performance Measurement and Metrics, Vol. 22 No. 3, pp. 161-173. https://doi.org/10.1108/PMM-05-2021-0026
 * **Artigo 2** - Xin Gu and Karen L. Blackmore. 2019. Developing a scholar classification scheme from publication patterns in academic science: A cluster analysis approach. J. Assoc. Inf. Sci. Technol. 70, 11 (November 2019), 1262–1276. DOI:https://doi.org/10.1002/asi.24195
+
+***
+
+**6. Aprendizagem não-supervisionada - parte III - Análise de agrupamento: algoritmos K-Means, DBSCAN, Hirárquicos** ([PPT](https://unbbr-my.sharepoint.com/:p:/g/personal/daltonmartins_unb_br/EUIAHLqJ-eZJkGK7g6sWHCcBIvz4s0m5TYFq07u048DQ6w?e=rrBFd9))
+* **Tópicos:** Apresenta os principais algoritmos para análise de agrupamento: K-means (algoritmo do tipo partição), DBSCAN (algoritmo baseado em densidade de pontos) e os 3 tipos de algoritmos hierárquicos: single-linkage, average-linkage, complete-linkage. Apresenta workflow de implementação dos 3 tipos de algoritmos no Knime a partir de uma base de dados de posts do Facebook.
+* **Artigo 1** -  Lund, B. and Ma, J. (2021), "A review of cluster analysis techniques and their uses in library and information science research: k-means and k-medoids clustering", Performance Measurement and Metrics, Vol. 22 No. 3, pp. 161-173. https://doi.org/10.1108/PMM-05-2021-0026
+* **Artigo 2** - Xin Gu and Karen L. Blackmore. 2019. Developing a scholar classification scheme from publication patterns in academic science: A cluster analysis approach. J. Assoc. Inf. Sci. Technol. 70, 11 (November 2019), 1262–1276. DOI:https://doi.org/10.1002/asi.24195
